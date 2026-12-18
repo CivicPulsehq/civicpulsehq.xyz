@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "shadows-in-the-bazaar",
+    "wing": "Studio",
+    "title": "Shadows in the Bazaar: Microclimates, Heritage, and Heat in Chandni Chowk",
+    "subtitle": "Field observations on street canyons, havelis, and thermal relief in Old Delhi",
+    "format": "FIELD ESSAY",
+    "tags": ["Urban Heat", "Microclimate", "Urban History", "Old Delhi"],
+    "image": "/assets/images/articles/shadows-in-the-bazaar/02-chandni-chowk-road.jpeg",
+    "type": "article",
+    "author": "Priyanshu Joshi",
+    "publication": "Global URBAN HEAT Media Lab × Pedestrian Space",
+    "date": "2026",
+    "readTime": "6 min read",
+    "articleFile": "/content/articles/shadows-in-the-bazaar.md",
+    "links": []
+  },
+  {
+    "slug": "palimpsest",
+    "wing": "Studio",
+    "title": "Palimpsest",
+    "subtitle": "Urban History & Spatial Research",
+    "format": "SERIES · PILOT",
+    "tags": ["Urban History", "Patiala", "Archival GIS", "Fieldwork"],
+    "logo": "/assets/images/projects/palimpsest/logo.png",
+    "invertLogoInDark": true,
+    "previewImage": "/assets/images/projects/palimpsest/logo.png",
+    "type": "project",
+    "status": "Pilot · Research stage",
+    "stack": "Archival Mapping · GIS · Satellite Data · Fieldwork",
+    "description": "PALIMPSEST is an urban history and spatial research initiative examining how historical layers, spatial transformations, and contemporary conditions shape cities. Launched with Patiala's 250-year evolution from its 1763 core around Qila Mubarak as its pilot study, the planned six-chapter series pairs archival mapping with GIS, satellite data, and local fieldwork—building a methodology meant to be extended to other cities over time.",
+    "links": []
+  },
+  {
+    "slug": "mosaic",
+    "wing": "Intelligence",
+    "title": "MOSAIC",
+    "subtitle": "Mapping Open Sites via AI & Interactive Co-design",
+    "format": "CONCEPT · WIP",
+    "tags": ["Co-design", "Open Map Data", "Street Imagery", "3D / Minecraft"],
+    "logo": "/assets/images/projects/mosaic/logo.png",
+    "invertLogoInDark": false,
+    "previewImage": "/assets/images/projects/mosaic/logo.png",
+    "type": "project",
+    "status": "Concept / WIP",
+    "stack": "Open Map Data · Street Imagery · AI · 3D / Minecraft",
+    "description": "MOSAIC (Mapping Open Sites via AI & Interactive Co-design) is an exploratory spatial-tech pipeline that converts open map data and street imagery into playable 3D Minecraft worlds. Designed for participatory public space workshops, the prototype aims to make urban design and site exploration accessible to communities and students.",
+    "links": []
+  }
+]

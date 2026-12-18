@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "CivicPulse",
+    "description": "CivicPulse is an infrastructure and urban intelligence initiative exploring how engineering, geospatial technologies, AI, and data analytics help create smarter, more sustainable, and resilient cities."
+  },
+  "hero": {
+    "pinTitle": "Patiala — where CivicPulse began",
+    "headline": "Building Intelligence for Better Cities",
+    "description": "CivicPulse is an infrastructure and urban intelligence initiative exploring how engineering, geospatial technologies, artificial intelligence, and data analytics can help create smarter, more sustainable, and resilient cities.",
+    "attribution": "Curated & built by Priyanshu Joshi"
+  },
+  "wings": [
+    {
+      "id": "Lab",
+      "label": "Lab",
+      "emptyNote": "Technical utilities and Python/GIS experiments are in progress — first builds coming soon."
+    },
+    {
+      "id": "Intelligence",
+      "label": "Intelligence",
+      "emptyNote": "Spatial and data-driven platforms coming soon."
+    },
+    {
+      "id": "Studio",
+      "label": "Studio",
+      "emptyNote": "Urban inquiry, essays, and spatial research coming soon."
+    }
+  ],
+  "about": {
+    "kicker": "CIVICPULSE · ABOUT",
+    "title": "Bridging Engineering, Spatial Tech, and Urban Inquiry",
+    "photo": "/assets/images/team/priyanshu-joshi.jpg",
+    "photoAlt": "Priyanshu Joshi",
+    "introHeading": "What is CivicPulse?",
+    "intro": [
+      "Civil engineering provides the foundation for how cities are physically built, but understanding how cities actually function—and how they should evolve—requires looking beyond structural systems into urban planning, design, history, and spatial analysis. CivicPulse bridges that gap, connecting engineering fundamentals with geospatial technology, data analytics, and urban research to examine how cities grow, adapt, and serve the people who inhabit them.",
+      "Structured as an interdisciplinary workbench rather than a conventional consultancy, CivicPulse brings together technical toolmaking, applied spatial platforms, and creative urban inquiry in one place—documenting ongoing experiments, field research, and spatial concepts as they develop."
+    ],
+    "ecosystemHeading": "Ecosystem",
+    "rootTitle": "CivicPulse",
+    "rootSubtitle": "Urban Intelligence",
+    "wings": [
+      {
+        "name": "CivicPulse Lab",
+        "role": "Technical Workspace",
+        "description": "A technical workspace for experimenting with and building web applications, games, GIS maps, and digital utilities."
+      },
+      {
+        "name": "CivicPulse Intelligence",
+        "role": "Spatial Platforms",
+        "description": "A division developing spatial and data-driven platforms to explore urban environments and infrastructure challenges."
+      },
+      {
+        "name": "CivicPulse Studio",
+        "role": "Creative & Research",
+        "description": "The creative and research division handling urban inquiry, writing, visualizations, articles, and project storytelling."
+      }
+    ],
+    "founderHeading": "Team",
+    "founderName": "Priyanshu Joshi",
+    "founderRole": "Platform Lead",
+    "founderBio": [
+      "Priyanshu Joshi leads CivicPulse, directing its work across spatial intelligence, digital toolmaking, and urban research. An undergraduate in Civil Engineering at the Thapar Institute of Engineering & Technology (TIET) in Patiala, he is steering his academic and technical work toward urban planning, urban design, urban history, and GIS/remote sensing.",
+      "His research includes a comparative study on density, infrastructure performance, and livability in Kowloon Walled City and Dharavi, alongside a published field essay, \"Shadows in the Bazaar\", examining heritage and microclimates in Old Delhi's Chandni Chowk through his Academic Research Internship with the Global URBAN HEAT Media Lab × Pedestrian Space. He is also an Innovation Award winner at the 2026 AI for Sustainability Hackathon at Canadian University Dubai, and actively builds with Python, QGIS, Google Earth Engine, and web technologies to turn spatial questions into accessible tools."
+    ],
+    "founderDetails": [
+      { "label": "Education", "value": "Civil Engineering · TIET, Patiala" },
+      { "label": "Focus", "value": "Urban Planning · Urban Design · Urban History · GIS & Remote Sensing" },
+      { "label": "Internship", "value": "Global URBAN HEAT Media Lab × Pedestrian Space" },
+      { "label": "Recognition", "value": "Innovation Award — AI for Sustainability Hackathon 2026, CUD" },
+      { "label": "Tools", "value": "Python · QGIS · Google Earth Engine · Web" }
+    ],
+    "email": "civicpulse.hq@gmail.com",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/priyanshu-joshi-tiet/" },
+      { "label": "Substack", "url": "https://substack.com/@kataksh" },
+      { "label": "GitHub", "url": "https://github.com/CivicPulsehq" }
+    ]
+  },
+  "footer": {
+    "status": "Platform Active",
+    "location": "Patiala, IN",
+    "email": "civicpulse.hq@gmail.com",
+    "links": [
+      { "label": "Substack", "url": "https://substack.com/@kataksh" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/priyanshu-joshi-tiet/" },
+      { "label": "GitHub", "url": "https://github.com/CivicPulsehq" }
+    ]
+  }
+}

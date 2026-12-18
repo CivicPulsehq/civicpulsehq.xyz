@@ -4,102 +4,94 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CivicPulse</title>
+<meta name="description" content="CivicPulse is an infrastructure and urban intelligence initiative exploring how engineering, geospatial technologies, AI, and data analytics help create smarter, more sustainable, and resilient cities.">
+<meta property="og:title" content="CivicPulse">
+<meta property="og:description" content="Building Intelligence for Better Cities — curated & built by Priyanshu Joshi.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/DARK_LOGO_SVG.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+  try {
+    var t = localStorage.getItem('cp-theme') ||
+      (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+</script>
 <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
 
 <header>
-  <div class="logo">
+  <a class="logo" href="#" id="homeLink" aria-label="CivicPulse home">
     <span class="logo-mark">
       <img class="logo-b" src="/assets/brand/DARK_LOGO_SVG.svg" alt="">
       <img class="logo-w" src="/assets/brand/LIGHT_LOGO_SVG.svg" alt="">
     </span>
-    CivicPulse
-  </div>
-  <nav>
-    <button class="nav-btn" id="aboutLink">About</button>
-    <button class="theme-toggle" id="themeToggle" aria-label="Switch the city's lights"><span class="knob"></span></button>
+    <span>CivicPulse</span>
+  </a>
+  <nav aria-label="Primary navigation">
+    <button type="button" class="nav-btn" id="aboutLink">About</button>
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch light and dark theme">
+      <span class="knob"></span>
+    </button>
   </nav>
 </header>
 
-<section class="hero">
-  <div class="map" aria-hidden="true">
-    <div class="map-img map-light"></div>
-    <div class="map-img map-dark"></div>
-    <span class="pin" title="Patiala — where CivicPulse began"></span>
-  </div>
-  <div class="hero-inner">
-  <h1>Building intelligence for better cities</h1>
-  <p>CivicPulse is an infrastructure and urban intelligence initiative exploring how engineering, geospatial technologies, AI, and data analytics help create smarter, more sustainable, and resilient cities.</p>
-  <div class="who">Priyanshu — Platform Lead, Civil Engineering &amp; Spatial Analytics</div>
-  </div>
-</section>
+<main>
+  <section class="hero">
+    <div class="map" aria-hidden="true">
+      <div class="map-img map-light"></div>
+      <div class="map-img map-dark"></div>
+      <span class="pin" id="heroPin" title="Patiala — where CivicPulse began"></span>
+    </div>
+    <div class="hero-inner">
+      <h1 id="heroHeadline">Building Intelligence for Better Cities</h1>
+      <p id="heroDesc">CivicPulse is an infrastructure and urban intelligence initiative exploring how engineering, geospatial technologies, artificial intelligence, and data analytics can help create smarter, more sustainable, and resilient cities.</p>
+      <div class="who" id="heroWho">Curated &amp; built by Priyanshu Joshi</div>
+    </div>
+  </section>
 
-<div class="filters" id="filters"></div>
+  <section class="controls" aria-label="Filter projects and articles">
+    <div class="filters" id="filters" role="tablist" aria-label="CivicPulse wings"></div>
+    <div class="filter-status" id="filterStatus" aria-live="polite" hidden></div>
+  </section>
 
-<div class="grid" id="grid"></div>
+  <div class="grid-wrap">
+    <section class="grid" id="grid" aria-label="Projects and articles"></section>
+  </div>
+</main>
 
 <footer>
-  <div class="status"><span class="dot"></span> Platform Active</div>
-  <div>Patiala, IN</div>
+  <div class="footer-left">
+    <div class="status"><span class="dot"></span> <span id="footerStatus">Platform Active</span></div>
+    <span class="footer-sep" aria-hidden="true">·</span>
+    <div id="footerLocation">Patiala, IN</div>
+  </div>
+  <div class="footer-links" id="footerLinks"></div>
 </footer>
 
 <div class="overlay" id="overlay"></div>
-<div class="drawer" id="drawer">
-  <button class="close" id="closeDrawer">×</button>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Project details">
+  <button type="button" class="close" id="closeDrawer" aria-label="Close details">×</button>
   <div id="drawerContent"></div>
-</div>
+</aside>
 
-<div class="about-overlay" id="aboutOverlay">
-  <div class="about-flip" id="aboutFlip">
-    <div class="about-face about-face-front"></div>
-    <div class="about-face about-face-back">
-      <div class="about-inner">
-        <button class="close about-close" id="closeAbout" aria-label="Back to CivicPulse">×</button>
-        <div class="about-kicker">CIVICPULSE</div>
-        <h1 class="about-title">Building intelligence for better cities</h1>
-        <h2 class="about-h2">What is CivicPulse?</h2>
-        <p class="about-lede">CivicPulse is an infrastructure and urban intelligence initiative exploring how engineering, geospatial technologies, AI, and data analytics help create smarter, more sustainable, and resilient cities. It brings together research, digital experimentation, and knowledge-sharing through a connected ecosystem.</p>
-
-        <div class="tree">
-          <div class="tree-root">CivicPulse</div>
-          <div class="tree-stem"></div>
-          <div class="branches">
-            <div class="branch">
-              <div class="branch-label">Lab</div>
-              <p>A technical workspace for experimenting with and building web apps, games, GIS maps, and digital tools.</p>
-            </div>
-            <div class="branch">
-              <div class="branch-label">Intelligence</div>
-              <p>A division developing spatial and data-driven platforms to explore urban environments and infrastructure challenges.</p>
-            </div>
-            <div class="branch">
-              <div class="branch-label">Studio</div>
-              <p>The creative and research division handling research, writing, visualizations, articles, and project storytelling.</p>
-            </div>
-          </div>
-        </div>
-
-        <h2 class="about-h2">Who's building it</h2>
-        <div class="about-founder">
-          <p>Civil Engineering undergraduate working at the intersection of structural engineering, geospatial technologies, AI, and urban data analytics. Building CivicPulse as a connected research ecosystem.</p>
-          <div class="about-founder-sig">Priyanshu — Platform Lead, Civil Engineering &amp; Spatial Analytics</div>
-        </div>
-      </div>
-    </div>
+<div class="about-overlay" id="aboutOverlay" aria-hidden="true" role="dialog" aria-label="About CivicPulse">
+  <div class="about-inner">
+    <div id="aboutContent"></div>
   </div>
 </div>
 
-<div class="article-sheet" id="articleSheet">
+<article class="article-sheet" id="articleSheet" aria-hidden="true" aria-label="Article reader">
   <div class="article-sheet-inner">
-    <button class="close article-close" id="closeArticle" aria-label="Close article">×</button>
+    <button type="button" class="close article-close" id="closeArticle" aria-label="Close article">×</button>
     <div id="articleContent"></div>
   </div>
-</div>
+</article>
 
+<script src="/js/markdown.js"></script>
 <script src="/js/main.js"></script>
 </body>
 </html>
